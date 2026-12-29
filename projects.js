@@ -1,6 +1,4 @@
-// To add a project: copy one { ... } block, paste it below the last one, keep the commas.
-// image: put the file in the images folder, then write "images/yourfile.png"
-// link: a full https:// address, or leave ""
+// EDIT THIS FILE to add content. Upload pictures beside this file and write the file name, e.g. "shot.png"
 const projects = [
   {
     "title": "Two-Tier Offline Facial Recognition and DTR System",
@@ -15,3 +13,7 @@ const projects = [
     "link": ""
   }
 ];
+
+// Example: { title: "Your hobby", description: "Why you enjoy it", image: "hobby.jpg" }
+// The Hobbies section stays hidden while this list is empty.
+const hobbies = [];
